@@ -8,8 +8,8 @@ I'm creating this github repo with the following aims:
 * Provide enhancements to the community version.
 * Hopefully allow anything useful to be shared upstream.
 
-I'd like to thank Sofintel IT Engineering S.L. for creating Zen Load Balancer in the first place - please visit them if you require commercial support at http://www.zenloadbalancer.com.
+I'd like to thank Sofintel IT Engineering S.L. for creating Zen Load Balancer in the first place - please visit them if you require commercial support http://www.zenloadbalancer.com.
 
-I'm starting off with Community version 3.07 and am aware that 3.09 is on the horizon. http://www.zenloadbalancer.com/community/roadmap/
+I'm starting off with Community version 3.05 and am aware that 3.07 is on the horizon. http://www.zenloadbalancer.com/community/roadmap/
 
 -Steve Goldthorpe
