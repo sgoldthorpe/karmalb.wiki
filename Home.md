@@ -8,12 +8,13 @@ I'm creating this github repo with the following aims:
 * Provide enhancements to the community version.
 * Hopefully allow anything useful to be shared upstream.
 
-I'd like to thank Sofintel IT Engineering S.L. for creating Zen Load Balancer in the first place - please visit them if you require commercial support http://www.zenloadbalancer.com.
+I'd like to thank Sofintel IT Engineering S.L. for creating Zen Load Balancer in the first place - please visit them if you require commercial support i.e. purchase their product(s) http://www.zenloadbalancer.com.  Please don't expect them to support this CE, that wouldn't be fair.
 
-I was originally going to start with Community version 3.05 and Wheezy, however I'm now going to target Community Version 3.7 and Jessie (Debian 8.2.0).  It might take a bit longer (systemd etc), but I feel uncomfortable to target a platform that going into LTS in February 2016.  I'm also concentrating on getting the release media correct before pulling all the integration parts together (which I've done before so it's only a matter of getting around to it).
+I was originally going to start with Community version 3.05 and Wheezy and then was targeting 3.7 with Jessie, but 3.10 was released this week with Jessie support already, so that is now the base of Karma LB.
 
-UPDATE
-Today 3.10 has been announced (due for release in a few weeks) which seems to tick most of the boxes (Jessie based utilising OS supplied binaries as appropriate).  I'd expect some of my 3.7 work to now stall whilst we await this much welcome update.
+It's all been a bit crazy with me finishing off at my current employer (going to keep my busy until the very end), but I have managed to spend some time hacking  (they're generously letting me contribute some work time).  All my current development is in the git 'develop' branch which I will periodically push back to 'master' as I hit milestones.  As of today, I still don't have a working LB, but most of the pieces are there now (I can create an ISO image that is installable, but he integration is far from complete).
+
+I'll upload simple instructions here soon.
 
 * http://www.zenloadbalancer.com/community/roadmap/
 * https://wiki.debian.org/LTS
