@@ -1,4 +1,4 @@
-# Welcome to the KarmaLB wiki! (Getting close to an initial release)
+# Welcome to the KarmaLB wiki! (Alpha build released)
 
 I'm creating this github repo with the following aims:
 * Create a community space to support Zen Load Balancer.
@@ -12,9 +12,8 @@ I'd like to thank Sofintel IT Engineering S.L. for creating Zen Load Balancer in
 
 I was originally going to start with Community version 3.05 and Wheezy and then was targeting 3.7 with Jessie, but 3.10 has been released with Jessie support already, so that is now the base of Karma LB.
 
-An alpha release is immenant - watch this space.
+I've built an alpha release that can now be downloaded from sourceforge.
 
-* http://www.zenloadbalancer.com/community/roadmap/
-* https://wiki.debian.org/LTS
+* http://www.karmalb.org.uk
 
 -Steve Goldthorpe
