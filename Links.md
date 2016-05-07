@@ -1,7 +1,4 @@
 # Links to key projects:
-* **Pen** - a highly scalable, highly available, robust load balancer for tcp and udp based protocols.
- * http://siag.nu/pen/
- * https://sources.debian.net/src/pen/
 * **Pound** - reverse proxy, load balancer and HTTPS front-end for Web server(s).
   * http://www.apsis.ch/pound
  * https://sources.debian.net/src/pound/
