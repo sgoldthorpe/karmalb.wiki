@@ -11,12 +11,10 @@ These instructions assume eth0 is the network interface KLB was installed with a
 ```
     systemctl restart systemd-modules-load.service
 ```
-
 3. you can test it's been loaded correctly if the bonding_masters file has been created
 ```
     ls /sys/class/net/bonding_masters
 ```
-
 4. add the bonding configuration in /etc/network/interfaces
 ```
 #zenmodified
@@ -35,7 +33,6 @@ iface bond0 inet manual
     cd /opt/klb/app/zbin
     ./replace-nic.sh eth1 bond0
 ```
-
 6. test the bonding is configured correctly
 ```
     cat /proc/net/bonding/bond0
@@ -69,7 +66,6 @@ Slave queue ID: 0
 ```
 shutdown -r now
 ```
-
 8. make a backup of KLB through the GUI.
 
 If your bonding configuration doesn't need to use eth0, skip step 5 and after the reboot configure the bond using the web GUI itself.
