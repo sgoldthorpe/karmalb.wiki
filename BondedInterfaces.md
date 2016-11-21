@@ -79,3 +79,5 @@ shutdown -r now
 If your bonding configuration doesn't need to use `eth0`, skip step 5 and after the reboot configure the bond using the web GUI itself.
 
 Other bonded configurations such as 802.3ad/LACP are also easily configured.  I can add example configurations as requested, but any Debian/Ubuntu document should contain enough information to customise the `interfaces` file appropriately.
+
+KLB 1.0a6 adds the following files to backups `/etc/network/interfaces` `/etc/modprobe.d/karmalb.conf` `/etc/modules-load.d/karmalb.conf` however restoring backups on dissimilar configurations (i.e. a bonded config on a non-bonded system) has not been tested (and unlikely to work).
