@@ -11,6 +11,7 @@ These instructions assume `eth0` is the network interface KLB was installed with
 #
 # ip_conntrack is required for keeping track of client requests
 ip_conntrack
+#
 # uncomment to enable bonding
 bonding
 ```
