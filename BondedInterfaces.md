@@ -4,11 +4,13 @@ The 1.0a6 release of KarmaLB introduces support for ethernet bonded interfaces p
 This requires manual configuration from the command line as the `root` user.
 ## Enabling bonding on KarmaLB 1.0a6+
 These instructions assume `eth0` is the network interface KLB was installed with and we are creating an active-backup bond of `eth0`/`eth1`.
-* edit the file `/etc/modules-load.d/karmalb.conf` uncommenting the `bonding` line
+* edit the file `/etc/modules-load.d/karmalb.conf` uncommenting the `bonding` line to load the kernel module
 ```
 # Karma Load Balancer modules
 # Add any kernel modules required by your installation here
 #
+# ip_conntrack is required for keeping track of client requests
+ip_conntrack
 # uncomment to enable bonding
 bonding
 ```
